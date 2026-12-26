@@ -1,0 +1,297 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f6f1e7;
+  --foreground: #10233d;
+  --navy: #10233d;
+  --navy-deep: #0a1729;
+  --teal: #1a9b90;
+  --teal-dark: #12756d;
+  --gold: #c6a14a;
+  --gold-soft: #e8d7a4;
+  --cream: #f6f1e7;
+  --card: #fffdf8;
+  --muted: #5d6b7c;
+  --line: rgba(16, 35, 61, 0.1);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-navy: var(--navy);
+  --color-navy-deep: var(--navy-deep);
+  --color-teal: var(--teal);
+  --color-teal-dark: var(--teal-dark);
+  --color-gold: var(--gold);
+  --color-gold-soft: var(--gold-soft);
+  --color-cream: var(--cream);
+  --color-card: var(--card);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --font-sans: var(--font-plus-jakarta);
+  --font-display: var(--font-fraunces);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 7rem;
+}
+
+body {
+  background:
+    radial-gradient(circle at top left, rgba(26, 155, 144, 0.08), transparent 28%),
+    radial-gradient(circle at top right, rgba(198, 161, 74, 0.1), transparent 24%),
+    var(--background);
+  color: var(--foreground);
+  font-family: var(--font-plus-jakarta), "Segoe UI", sans-serif;
+}
+
+::selection {
+  background: rgba(26, 155, 144, 0.2);
+  color: var(--navy);
+}
+
+.font-display {
+  font-family: var(--font-fraunces), Georgia, serif;
+}
+
+.container-page {
+  width: min(1180px, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+.glass-panel {
+  background: rgba(255, 253, 248, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow: 0 20px 60px rgba(16, 35, 61, 0.08);
+  backdrop-filter: blur(18px);
+}
+
+.card-surface {
+  background: var(--card);
+  border: 1px solid var(--line);
+  box-shadow: 0 16px 40px rgba(16, 35, 61, 0.05);
+}
+
+.gold-line {
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+
+.mesh-grid {
+  background-image:
+    linear-gradient(rgba(16, 35, 61, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(16, 35, 61, 0.05) 1px, transparent 1px);
+  background-size: 42px 42px;
+}
+
+.shimmer {
+  position: relative;
+  overflow: hidden;
+}
+
+.shimmer::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    110deg,
+    transparent 20%,
+    rgba(255, 255, 255, 0.35) 45%,
+    transparent 70%
+  );
+  transform: translateX(-120%);
+  animation: shimmer 4.8s ease-in-out infinite;
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee 28s linear infinite;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes shimmer {
+  0%,
+  55% {
+    transform: translateX(-120%);
+  }
+  75%,
+  100% {
+    transform: translateX(120%);
+  }
+}
+
+@keyframes float-soft {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.float-soft {
+  animation: float-soft 6s ease-in-out infinite;
+}
+
+.type-caret {
+  display: inline-block;
+  width: 3px;
+  height: 0.82em;
+  margin-left: 3px;
+  background: var(--gold);
+  vertical-align: -0.06em;
+  animation: caret-blink 0.9s steps(1) infinite;
+}
+
+.type-caret-body {
+  width: 2px;
+  height: 0.95em;
+  background: var(--teal);
+}
+
+@keyframes caret-blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal-up {
+  animation: reveal-up 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.9);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1.35);
+    opacity: 0;
+  }
+}
+
+.pulse-ring::before {
+  content: "";
+  position: absolute;
+  inset: -6px;
+  border-radius: 999px;
+  border: 1px solid rgba(26, 155, 144, 0.45);
+  animation: pulse-ring 2.2s ease-out infinite;
+}
+
+.hero-persona {
+  position: relative;
+  display: grid;
+  min-height: 440px;
+  place-items: center;
+}
+
+.hero-persona-glow {
+  position: absolute;
+  width: 340px;
+  height: 340px;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle, rgba(198, 161, 74, 0.28), transparent 64%),
+    radial-gradient(circle at 28% 72%, rgba(26, 155, 144, 0.22), transparent 60%);
+  filter: blur(12px);
+  pointer-events: none;
+}
+
+.hero-persona-stage {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 420px);
+  height: min(68vh, 540px);
+  animation: hero-persona-float 6.5s ease-in-out infinite;
+}
+
+.hero-persona-image {
+  object-fit: contain;
+  object-position: center bottom;
+  opacity: 0;
+  filter: drop-shadow(0 24px 36px rgba(16, 35, 61, 0.14));
+  transition: opacity 0.7s ease;
+  pointer-events: none;
+}
+
+.hero-persona-image.is-active {
+  opacity: 1;
+}
+
+@keyframes hero-persona-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@media (max-width: 1023px) {
+  .hero-persona {
+    min-height: 360px;
+  }
+
+  .hero-persona-stage {
+    width: min(100%, 300px);
+    height: 340px;
+  }
+}
+
+@media (max-width: 639px) {
+  .hero-persona {
+    min-height: 300px;
+  }
+
+  .hero-persona-stage {
+    width: min(100%, 240px);
+    height: 280px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .marquee-track,
+  .shimmer::after,
+  .float-soft,
+  .pulse-ring::before,
+  .reveal-up,
+  .type-caret,
+  .hero-persona-stage {
+    animation: none;
+  }
+
+  .hero-persona-image {
+    transition: none;
+  }
+}
