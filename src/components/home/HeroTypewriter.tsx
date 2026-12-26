@@ -123,7 +123,10 @@ export function HeroTypewriter() {
             const count = visibleCounts[index] ?? 0;
             const showCaret = cursorOn && activeLine === index;
             return (
-              <span key={`${sceneIndex}-h-${index}`} className={`block ${line.gold ? "text-gold" : ""}`}>
+              <span
+                key={`${sceneIndex}-h-${index}`}
+                className={`block ${line.gold ? "shiny-text-gold" : "shiny-text"}`}
+              >
                 {line.text.slice(0, count)}
                 {showCaret ? <span className="type-caret" /> : null}
                 {count === 0 && !showCaret ? "\u00a0" : null}
@@ -140,7 +143,7 @@ export function HeroTypewriter() {
             const count = visibleCounts[lineIndex] ?? 0;
             const showCaret = cursorOn && activeLine === lineIndex;
             return (
-              <span key={`${sceneIndex}-b-${index}`} className="block">
+              <span key={`${sceneIndex}-b-${index}`} className="shiny-text-body block">
                 {line.text.slice(0, count)}
                 {showCaret ? <span className="type-caret type-caret-body" /> : null}
                 {count === 0 && !showCaret ? "\u00a0" : null}

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Check } from "lucide-react";
 import { DisclaimerBand } from "@/components/home/DisclaimerBand";
 import { PackageGrid } from "@/components/packages/PackageGrid";
+import { PlansPersona } from "@/components/packages/PlansPersona";
 import { Container } from "@/components/ui/Container";
 import { PageHero } from "@/components/ui/PageHero";
 import { Reveal } from "@/components/ui/Reveal";
@@ -41,6 +42,11 @@ export default function SignalsPage() {
                   {item}
                 </p>
               ))}
+            </div>
+          </Reveal>
+          <Reveal delay={0.06}>
+            <div className="mb-8">
+              <PlansPersona />
             </div>
           </Reveal>
           <PackageGrid items={signalPackages} />

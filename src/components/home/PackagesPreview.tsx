@@ -3,6 +3,7 @@ import { Container } from "@/components/ui/Container";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { PackageGrid } from "@/components/packages/PackageGrid";
+import { PlansPersona } from "@/components/packages/PlansPersona";
 import { learningPackages, signalPackages } from "@/lib/packages";
 
 export function PackagesPreview() {
@@ -21,7 +22,12 @@ export function PackagesPreview() {
             </Button>
           </div>
         </Reveal>
-        <div className="mt-10">
+        <Reveal delay={0.08}>
+          <div className="mt-8">
+            <PlansPersona />
+          </div>
+        </Reveal>
+        <div className="mt-8">
           <PackageGrid items={signalPackages} />
         </div>
         <p className="mt-5 text-sm text-muted">
