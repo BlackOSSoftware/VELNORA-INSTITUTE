@@ -21,11 +21,11 @@ export function Footer() {
           <Link href="/" className="inline-flex items-center gap-3">
             <span className="rounded-2xl bg-white p-2">
               <Image
-                src="/logo-mark.png"
+                src="/logo-diamond-mark.png"
                 alt=""
-                width={40}
-                height={50}
-                className="h-10 w-auto"
+                width={282}
+                height={214}
+                className="h-9 w-auto"
               />
             </span>
             <span>

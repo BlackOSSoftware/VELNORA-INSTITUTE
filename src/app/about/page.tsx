@@ -27,20 +27,20 @@ export default function AboutPage() {
           <Reveal>
             <div className="card-surface flex items-center justify-center rounded-[32px] p-10">
               <Image
-                src="/logo.png"
+                src="/logo-diamond.png"
                 alt="Prime Market Solutions"
-                width={360}
-                height={300}
-                className="h-auto w-full max-w-xs"
+                width={1123}
+                height={234}
+                className="h-auto w-full max-w-sm"
               />
             </div>
           </Reveal>
           <Reveal delay={0.08}>
             <div className="space-y-5 text-base leading-8 text-muted">
               <p>
-                The brand mark combines a crown, a rising path, and a disciplined
-                market identity. That is the standard we aim for: professional,
-                ambitious, and grounded.
+                The brand mark is a cut diamond, traced in gold: clarity, precision,
+                and value built under pressure. That is the standard we aim for:
+                professional, ambitious, and grounded.
               </p>
               <p>
                 Some members want ongoing signal guidance. Others want to learn first.

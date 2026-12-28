@@ -13,7 +13,7 @@ import { createMetadata } from "@/lib/seo";
 export const metadata: Metadata = createMetadata({
   title: "Signal Service Packages",
   description:
-    "Choose a Prime Market Solutions signal package: 1 month $299, 3 months $699, 6 months $1,100, or 1 year $1,500.",
+    "Choose a Prime Market Solutions signal package: 1 month $499, 3 months $1,200, 6 months $1,900, or 1 year $2,999.",
   path: "/signals",
 });
 
@@ -51,8 +51,8 @@ export default function SignalsPage() {
           </Reveal>
           <PackageGrid items={signalPackages} />
           <p className="mt-6 text-sm text-muted">
-            Prices are in USD. 1 Month $299 · 3 Months $699 · 6 Months $1,100 · 1 Year
-            $1,500.
+            Prices are in USD. 1 Month $499 · 3 Months $1,200 · 6 Months $1,900 · 1 Year
+            $2,999.
           </p>
         </Container>
       </section>

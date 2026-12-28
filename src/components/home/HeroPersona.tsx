@@ -10,7 +10,7 @@ const personas = [
     alt: "Smiling 3D businesswoman holding a laptop",
   },
   {
-    src: "/hero-persona-female-2-brand.png",
+    src: "/hero-persona-female-2-diamond.png",
     alt: "Smiling 3D businesswoman holding a board with Prime Market Solutions",
   },
 ] as const;

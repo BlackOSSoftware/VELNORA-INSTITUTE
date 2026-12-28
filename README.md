@@ -14,8 +14,8 @@ Open [http://localhost:3000](http://localhost:3000).
 ## Brand and packages
 
 - Brand: Prime Market Solutions
-- Logo assets: `public/logo.png`, `public/logo-mark.png`
-- Signal packages: 1 Month $299, 3 Months $699, 6 Months $1,100, 1 Year $1,500
+- Logo assets: `public/logo-diamond.png`, `public/logo-diamond-mark.png` (generated from `assets/logo-diamond.png` by `scripts/process_logo.py`)
+- Signal packages: 1 Month $499, 3 Months $1,200, 6 Months $1,900, 1 Year $2,999
 - Learning packages: Basic $499, Basic to Advanced $1,100
 - Learning format: 20 days of sessions + 1 year of assistance
 

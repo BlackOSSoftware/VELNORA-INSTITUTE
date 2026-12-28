@@ -8,7 +8,6 @@ import { Mission } from "@/components/home/Mission";
 import { PackagesPreview } from "@/components/home/PackagesPreview";
 import { Process } from "@/components/home/Process";
 import { ServicesGrid } from "@/components/home/ServicesGrid";
-import { Stats } from "@/components/home/Stats";
 import { Testimonials } from "@/components/home/Testimonials";
 import { WhyUs } from "@/components/home/WhyUs";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -48,7 +47,6 @@ export default function HomePage() {
       <JsonLd data={[faqLd, offerLd]} />
       <Hero />
       <MarketMarquee />
-      <Stats />
       <Mission />
       <ServicesGrid />
       <WhyUs />

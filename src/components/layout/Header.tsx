@@ -46,12 +46,12 @@ export function Header() {
         >
           <Link href="/" className="flex items-center gap-3" aria-label={siteConfig.name}>
             <Image
-              src="/logo-mark.png"
+              src="/logo-diamond-mark.png"
               alt={`${siteConfig.name} logo`}
-              width={44}
-              height={54}
-              className="h-11 w-auto"
-              priority
+              width={282}
+              height={214}
+              className="h-10 w-auto"
+              preload
             />
             <span className="leading-tight">
               <span className="block text-sm font-extrabold tracking-wide text-navy uppercase">

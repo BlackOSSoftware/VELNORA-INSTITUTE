@@ -37,12 +37,7 @@ export function PackagesPreview() {
 
         <div className="mt-20">
           <Reveal>
-            <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
-              <SectionHeading
-                eyebrow="Learning packages"
-                title="20 days of learning, then 1 year of continued support"
-                description="Two clear education paths: Basic, and Basic to Advanced."
-              />
+            <div className="flex flex-col lg:flex-row lg:justify-end">
               <Button href="/learning" variant="ghost">
                 See learning details
               </Button>

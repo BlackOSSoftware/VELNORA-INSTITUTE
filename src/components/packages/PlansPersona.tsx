@@ -5,7 +5,7 @@ export function PlansPersona() {
     <div className="plans-persona">
       <div className="plans-persona-glow" />
       <Image
-        src="/plans-persona.png"
+        src="/plans-signal-persona.png"
         alt="Smiling 3D advisor holding the Prime Market Solutions signal plans"
         width={1158}
         height={1218}

@@ -48,13 +48,6 @@ export const markets = [
   "Global Sessions",
 ] as const;
 
-export const stats = [
-  { value: 20, suffix: "", label: "Days of structured learning" },
-  { value: 1, suffix: " Year", label: "Continued learning support" },
-  { value: 4, suffix: "", label: "Signal membership options" },
-  { value: 2, suffix: "", label: "Clear learning pathways" },
-] as const;
-
 export const services = [
   {
     slug: "signals",
@@ -228,7 +221,7 @@ export const faqs = [
   {
     question: "Are prices in USD?",
     answer:
-      "Yes. Signal packages are $299, $699, $1,100, and $1,500. Learning packages are $499 and $1,100.",
+      "Yes. Signal packages are $499, $1,200, $1,900, and $2,999. Learning packages are $499 and $1,100.",
   },
 ] as const;
 
