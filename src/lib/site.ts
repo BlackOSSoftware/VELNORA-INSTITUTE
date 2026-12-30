@@ -15,10 +15,11 @@ export const siteConfig = {
 
 export const navLinks = [
   { href: "/", label: "Home" },
+  { href: "/about", label: "About" },
   { href: "/services", label: "Services" },
   { href: "/signals", label: "Signals" },
   { href: "/learning", label: "Learning" },
-  { href: "/about", label: "About" },
+  
   { href: "/contact", label: "Contact" },
 ] as const;
 
