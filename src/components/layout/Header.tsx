@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
+import { EASE } from "@/lib/motion";
 import { ArrowRight, Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { cn } from "@/lib/cn";
@@ -72,14 +73,21 @@ export function Header() {
                   key={link.href}
                   href={link.href}
                   className={cn(
-                    "inline-flex items-center gap-1.5 rounded-full px-3 py-2 text-sm font-medium transition",
-                    active
-                      ? "bg-navy text-white"
-                      : "text-navy/75 hover:bg-white hover:text-navy",
+                    "relative inline-flex items-center gap-1.5 rounded-full px-3 py-2 text-sm font-medium transition-colors duration-200",
+                    active ? "text-white" : "text-navy/75 hover:text-navy",
                   )}
                 >
-                  {Icon ? <Icon size={15} aria-hidden /> : null}
-                  {link.label}
+                  {active ? (
+                    <motion.span
+                      layoutId="nav-active-pill"
+                      className="absolute inset-0 rounded-full bg-navy"
+                      transition={{ duration: 0.4, ease: EASE }}
+                    />
+                  ) : null}
+                  <span className="relative inline-flex items-center gap-1.5">
+                    {Icon ? <Icon size={15} aria-hidden /> : null}
+                    {link.label}
+                  </span>
                 </Link>
               );
             })}
@@ -116,26 +124,34 @@ export function Header() {
             >
               <div className="flex flex-col gap-1">
                 {navLinks.map((link) => {
+                  const active = pathname === link.href;
                   const Icon = navIcons[link.href];
                   return (
                     <Link
                       key={link.href}
                       href={link.href}
                       className={cn(
-                        "inline-flex items-center gap-3 rounded-2xl px-4 py-3 text-sm font-medium",
-                        pathname === link.href
-                          ? "bg-navy text-white"
-                          : "text-navy hover:bg-white",
+                        "relative inline-flex items-center gap-3 rounded-2xl px-4 py-3 text-sm font-medium transition-colors duration-200",
+                        active ? "text-white" : "text-navy hover:text-navy",
                       )}
                     >
-                      {Icon ? (
-                        <Icon
-                          size={17}
-                          className={pathname === link.href ? "text-gold" : "text-teal"}
-                          aria-hidden
+                      {active ? (
+                        <motion.span
+                          layoutId="nav-active-pill-mobile"
+                          className="absolute inset-0 rounded-2xl bg-navy"
+                          transition={{ duration: 0.35, ease: EASE }}
                         />
                       ) : null}
-                      {link.label}
+                      <span className="relative inline-flex items-center gap-3">
+                        {Icon ? (
+                          <Icon
+                            size={17}
+                            className={active ? "text-gold" : "text-teal"}
+                            aria-hidden
+                          />
+                        ) : null}
+                        {link.label}
+                      </span>
                     </Link>
                   );
                 })}
