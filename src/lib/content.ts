@@ -53,7 +53,6 @@ export const services = [
     slug: "signals",
     href: "/signals",
     title: "Signal Service",
-    eyebrow: "Market guidance",
     description:
       "Professional trading signals and market guidance designed to support a more disciplined trading journey.",
     icon: "signals" as const,
@@ -62,7 +61,6 @@ export const services = [
     slug: "learning",
     href: "/learning",
     title: "Trading Education",
-    eyebrow: "Structured learning",
     description:
       "Basic and Basic-to-Advanced learning packages with 20 days of sessions and one year of assistance.",
     icon: "learning" as const,
@@ -71,7 +69,6 @@ export const services = [
     slug: "research",
     href: "/services",
     title: "Market Research",
-    eyebrow: "Clear context",
     description:
       "Research-led commentary across Forex, Gold, and related markets, focused on process rather than noise.",
     icon: "research" as const,

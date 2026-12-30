@@ -22,7 +22,6 @@ export function ServicesGrid() {
       <Container>
         <Reveal>
           <SectionHeading
-            eyebrow="Services"
             title="Everything you need to learn, follow, and review the market"
             description="Choose a focused service or combine education with ongoing signal support."
           />
@@ -39,9 +38,6 @@ export function ServicesGrid() {
                   <span className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-teal/10 text-teal">
                     <Icon size={22} />
                   </span>
-                  <p className="mt-5 text-xs font-semibold tracking-[0.16em] text-gold uppercase">
-                    {service.eyebrow}
-                  </p>
                   <h3 className="mt-2 text-2xl font-semibold text-navy">{service.title}</h3>
                   <p className="mt-3 flex-1 text-sm leading-6 text-muted">
                     {service.description}

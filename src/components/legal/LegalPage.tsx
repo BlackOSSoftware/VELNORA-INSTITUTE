@@ -3,21 +3,19 @@ import { PageHero } from "@/components/ui/PageHero";
 import { Reveal } from "@/components/ui/Reveal";
 
 type LegalPageProps = {
-  eyebrow: string;
   title: string;
   description: string;
   children: React.ReactNode;
 };
 
 export function LegalPage({
-  eyebrow,
   title,
   description,
   children,
 }: LegalPageProps) {
   return (
     <>
-      <PageHero eyebrow={eyebrow} title={title} description={description} />
+      <PageHero title={title} description={description} />
       <section className="pb-20">
         <Container>
           <Reveal>

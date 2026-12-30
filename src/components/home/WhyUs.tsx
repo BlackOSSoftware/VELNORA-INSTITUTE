@@ -26,7 +26,6 @@ export function WhyUs() {
       <Container>
         <Reveal>
           <SectionHeading
-            eyebrow="Why traders stay"
             title="A considered desk for people who prefer precision over volume"
             description="The service is designed around clarity: defined packages, a real learning path, and communication that respects risk."
           />

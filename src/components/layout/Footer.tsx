@@ -11,11 +11,13 @@ import {
 } from "lucide-react";
 import { legalIcons, navIcons } from "@/lib/nav-icons";
 import { legalLinks, navLinks, siteConfig, whatsappHref } from "@/lib/site";
+import { Reveal } from "@/components/ui/Reveal";
 
 export function Footer() {
   return (
     <footer className="mt-auto bg-navy-deep text-white">
       <div className="h-px gold-line" />
+      <Reveal>
       <div className="container-page grid gap-10 py-16 md:grid-cols-2 lg:grid-cols-4">
         <div className="lg:col-span-1">
           <Link href="/" className="inline-flex items-center gap-3">
@@ -135,6 +137,7 @@ export function Footer() {
           </ul>
         </div>
       </div>
+      </Reveal>
 
       <div className="border-t border-white/10">
         <div className="container-page flex flex-col gap-3 py-5 text-xs leading-5 text-white/55 sm:flex-row sm:items-center sm:justify-between">

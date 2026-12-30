@@ -3,6 +3,7 @@ import Image from "next/image";
 import { Process } from "@/components/home/Process";
 import { DisclaimerBand } from "@/components/home/DisclaimerBand";
 import { Container } from "@/components/ui/Container";
+import { ImageReveal } from "@/components/ui/ImageReveal";
 import { PageHero } from "@/components/ui/PageHero";
 import { Reveal } from "@/components/ui/Reveal";
 import { createMetadata } from "@/lib/seo";
@@ -18,13 +19,12 @@ export default function AboutPage() {
   return (
     <>
       <PageHero
-        eyebrow="About"
         title="A market desk built around education, signals, and cleaner decisions"
         description="Prime Market Solutions helps people approach Forex, Gold, and related markets with more structure. The work is educational and research-led."
       />
       <section className="pb-16">
         <Container className="grid items-center gap-10 lg:grid-cols-[0.8fr_1.2fr]">
-          <Reveal>
+          <ImageReveal>
             <div className="card-surface flex items-center justify-center rounded-[32px] p-10">
               <Image
                 src="/logo-diamond.png"
@@ -34,7 +34,7 @@ export default function AboutPage() {
                 className="h-auto w-full max-w-sm"
               />
             </div>
-          </Reveal>
+          </ImageReveal>
           <Reveal delay={0.08}>
             <div className="space-y-5 text-base leading-8 text-muted">
               <p>

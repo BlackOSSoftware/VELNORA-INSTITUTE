@@ -20,14 +20,13 @@ export default function ContactPage() {
   return (
     <>
       <PageHero
-        eyebrow="Contact"
         title="Start a conversation with the desk"
         description="Ask about signal packages, the learning path, or how support works. No obligation."
       />
       <section className="pb-20">
         <Container className="grid gap-8 lg:grid-cols-[0.85fr_1.15fr]">
-          <Reveal>
-            <div className="space-y-4">
+          <div className="space-y-4">
+            <Reveal>
               <a
                 href={`mailto:${siteConfig.email}`}
                 className="card-surface flex items-start gap-3 rounded-[24px] p-5"
@@ -38,6 +37,8 @@ export default function ContactPage() {
                   <span className="text-sm text-muted">{siteConfig.email}</span>
                 </span>
               </a>
+            </Reveal>
+            <Reveal delay={0.06}>
               <a
                 href={whatsappHref()}
                 target="_blank"
@@ -50,6 +51,8 @@ export default function ContactPage() {
                   <span className="text-sm text-muted">{siteConfig.phone}</span>
                 </span>
               </a>
+            </Reveal>
+            <Reveal delay={0.12}>
               <a
                 href={whatsappHref()}
                 target="_blank"
@@ -64,8 +67,8 @@ export default function ContactPage() {
                   </span>
                 </span>
               </a>
-            </div>
-          </Reveal>
+            </Reveal>
+          </div>
           <Reveal delay={0.08}>
             <Suspense fallback={<ContactForm />}>
               <ContactFormWithQuery />

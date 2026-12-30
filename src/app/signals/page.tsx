@@ -28,7 +28,6 @@ export default function SignalsPage() {
   return (
     <>
       <PageHero
-        eyebrow="Signal service packages"
         title="Choose the package that best suits your trading goals"
         description="Get professional trading signals and market guidance to support your trading journey."
       />
@@ -60,7 +59,6 @@ export default function SignalsPage() {
         <Container>
           <Reveal>
             <SectionHeading
-              eyebrow="How signals are framed"
               title="Guidance with context, not random alerts"
               description="The signal service is built to help you follow a more organised process. Every membership is time-based, with no promise of results."
             />

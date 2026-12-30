@@ -10,7 +10,6 @@ export function Testimonials() {
       <Container>
         <Reveal>
           <SectionHeading
-            eyebrow="Member notes"
             title="What members say about the process"
             description="Experiences describe communication and education. They are not performance claims and do not indicate future results."
           />

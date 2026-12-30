@@ -12,7 +12,6 @@ export const metadata: Metadata = createMetadata({
 export default function PrivacyPage() {
   return (
     <LegalPage
-      eyebrow="Legal"
       title="Privacy policy"
       description="This policy explains what information we collect when you contact the desk."
     >

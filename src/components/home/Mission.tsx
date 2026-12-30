@@ -9,7 +9,6 @@ export function Mission() {
       <Container className="grid items-start gap-10 lg:grid-cols-[1.05fr_0.95fr]">
         <Reveal>
           <SectionHeading
-            eyebrow="Our mission"
             title="Helping traders make more informed decisions with structure and guidance"
             description="Prime Market Solutions is built for individuals who want market education and signal support without unnecessary noise. We focus on process, communication, and a clearer way to approach Forex, Gold, and related markets."
           />

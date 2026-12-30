@@ -14,12 +14,7 @@ export function Hero() {
       <Container className="relative z-10">
         <div className="grid items-center gap-8 lg:grid-cols-[minmax(0,1.05fr)_minmax(320px,0.95fr)] lg:gap-6">
           <div className="max-w-2xl">
-            <Reveal>
-              <p className="inline-flex items-center rounded-full border border-gold/30 bg-white/75 px-3 py-1 text-xs font-semibold tracking-[0.18em] text-teal-dark uppercase">
-                Market research desk
-              </p>
-            </Reveal>
-            <Reveal delay={0.08}>
+            <Reveal delay={0.05}>
               <HeroTypewriter />
             </Reveal>
             <Reveal delay={0.22}>

@@ -29,7 +29,7 @@ export function PackageCard({ item }: PackageCardProps) {
       ) : null}
       <p
         className={cn(
-          "text-xs font-semibold tracking-[0.16em] uppercase",
+          "text-xs font-medium",
           item.featured ? "text-gold" : "text-teal-dark",
         )}
       >

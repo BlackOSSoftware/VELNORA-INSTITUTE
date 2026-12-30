@@ -12,7 +12,6 @@ export const metadata: Metadata = createMetadata({
 export default function RefundPage() {
   return (
     <LegalPage
-      eyebrow="Legal"
       title="Refund policy"
       description="Please review package details carefully before completing a purchase."
     >

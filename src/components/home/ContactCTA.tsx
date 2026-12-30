@@ -9,7 +9,6 @@ export function ContactCTA() {
       <Container className="grid items-start gap-10 lg:grid-cols-[0.9fr_1.1fr]">
         <Reveal>
           <SectionHeading
-            eyebrow="Start a conversation"
             title="Ask about signals, learning, or how support works"
             description="No obligation. Tell us what you want to understand and we will reply with information and education only."
           />

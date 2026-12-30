@@ -9,7 +9,6 @@ export function Markets() {
       <Container>
         <Reveal>
           <SectionHeading
-            eyebrow="Markets"
             title="Coverage across the markets traders actually watch"
             description="Forex, Gold, commodities, and broader risk tone — presented with context instead of clutter."
           />
@@ -18,7 +17,7 @@ export function Markets() {
           {marketCards.map((market, index) => (
             <Reveal key={market.title} delay={index * 0.06}>
               <article className="card-surface rounded-[28px] p-6">
-                <p className="text-xs font-semibold tracking-[0.16em] text-teal uppercase">
+                <p className="text-xs font-medium text-teal">
                   {market.pair}
                 </p>
                 <h3 className="mt-2 font-display text-3xl text-navy">{market.title}</h3>

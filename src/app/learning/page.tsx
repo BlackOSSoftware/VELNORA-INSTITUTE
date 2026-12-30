@@ -21,7 +21,6 @@ export default function LearningPage() {
   return (
     <>
       <PageHero
-        eyebrow="Learning packages"
         title="20 days of learning sessions and 1 year of continued support"
         description="Two education pathways for traders who want a complete foundation, or a full journey from basic to advanced."
       />
@@ -30,7 +29,7 @@ export default function LearningPage() {
           <div className="grid gap-5 md:grid-cols-2">
             <Reveal>
               <div className="card-surface rounded-[28px] p-6">
-                <p className="text-xs font-semibold tracking-[0.16em] text-teal uppercase">
+                <p className="text-xs font-medium text-teal">
                   Course duration
                 </p>
                 <h2 className="mt-2 font-display text-3xl text-navy">20 Days</h2>
@@ -41,7 +40,7 @@ export default function LearningPage() {
             </Reveal>
             <Reveal delay={0.08}>
               <div className="card-surface rounded-[28px] p-6">
-                <p className="text-xs font-semibold tracking-[0.16em] text-gold uppercase">
+                <p className="text-xs font-medium text-gold">
                   Assistance
                 </p>
                 <h2 className="mt-2 font-display text-3xl text-navy">
@@ -65,7 +64,6 @@ export default function LearningPage() {
         <Container>
           <Reveal>
             <SectionHeading
-              eyebrow="Curriculum"
               title="What the learning path is built to cover"
               description="The Basic package focuses on foundation skills. The Basic to Advanced package extends that path into a more complete trading education."
             />

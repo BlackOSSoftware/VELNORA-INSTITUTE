@@ -17,7 +17,6 @@ export default function ServicesPage() {
   return (
     <>
       <PageHero
-        eyebrow="Services"
         title="Signal support, structured learning, and clearer market context"
         description="Prime Market Solutions offers two core pathways: professional signal memberships and trading education packages, supported by research-led market commentary."
       />

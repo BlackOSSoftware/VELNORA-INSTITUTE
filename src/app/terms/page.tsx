@@ -11,7 +11,6 @@ export const metadata: Metadata = createMetadata({
 export default function TermsPage() {
   return (
     <LegalPage
-      eyebrow="Legal"
       title="Terms of use"
       description="By using this website or purchasing a package, you agree to these terms."
     >

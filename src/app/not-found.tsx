@@ -1,10 +1,12 @@
 import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
+import { Reveal } from "@/components/ui/Reveal";
 
 export default function NotFound() {
   return (
     <section className="pt-36 pb-24">
       <Container className="text-center">
+        <Reveal>
         <p className="text-xs font-semibold tracking-[0.18em] text-teal uppercase">
           404
         </p>
@@ -19,6 +21,7 @@ export default function NotFound() {
             View services
           </Button>
         </div>
+        </Reveal>
       </Container>
     </section>
   );

@@ -12,7 +12,6 @@ export const metadata: Metadata = createMetadata({
 export default function DisclaimerPage() {
   return (
     <LegalPage
-      eyebrow="Legal"
       title="Risk disclaimer"
       description="Please read this before using any signal, course, or market commentary from Prime Market Solutions."
     >

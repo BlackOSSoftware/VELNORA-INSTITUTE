@@ -13,7 +13,6 @@ export function PackagesPreview() {
         <Reveal>
           <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
             <SectionHeading
-              eyebrow="Signal service packages"
               title="Choose the package that best suits your trading goals"
               description="Get professional trading signals and market guidance to support your trading journey."
             />

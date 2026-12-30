@@ -1,23 +1,24 @@
 "use client";
 
 import { useState } from "react";
-import { AnimatePresence, motion } from "framer-motion";
+import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { ChevronDown } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { Reveal } from "@/components/ui/Reveal";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { faqs } from "@/lib/content";
 import { cn } from "@/lib/cn";
+import { EASE } from "@/lib/motion";
 
 export function FAQ() {
   const [open, setOpen] = useState<number | null>(0);
+  const reduceMotion = useReducedMotion();
 
   return (
     <section className="py-16">
       <Container className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr]">
         <Reveal>
           <SectionHeading
-            eyebrow="FAQ"
             title="Common questions"
             description="Straight answers about packages, learning, and what this service is — and is not."
           />
@@ -49,7 +50,10 @@ export function FAQ() {
                         initial={{ height: 0, opacity: 0 }}
                         animate={{ height: "auto", opacity: 1 }}
                         exit={{ height: 0, opacity: 0 }}
-                        transition={{ duration: 0.25 }}
+                        transition={{
+                          duration: reduceMotion ? 0 : 0.3,
+                          ease: EASE,
+                        }}
                       >
                         <p className="px-5 pb-5 text-sm leading-6 text-muted">
                           {item.answer}

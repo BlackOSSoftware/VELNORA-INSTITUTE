@@ -10,7 +10,6 @@ export function Process() {
         <Reveal>
           <SectionHeading
             light
-            eyebrow="How it works"
             title="Disciplined. Research-driven. Built around a process."
             description="A simple path from first conversation to a more structured way of working with the market."
           />
